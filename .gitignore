@@ -1,0 +1,49 @@
+# Copyrighted game files & assets
+*.iso
+*.xiso
+*.xbe
+*.xmv
+
+# Local work, build, logs, and distribution directories
+local_work/
+game_files/
+build/
+logs/
+dist/
+
+# Generated recompilation, disassembly, and analysis outputs
+**/recomp/gen/
+**/disasm/output/
+build/gen/
+recomp_*.c
+recomp_*.h
+*analysis.json
+functions.json
+xrefs.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDEs & CMake user presets
+.vs/
+.idea/
+CMakeUserPresets.json
+
+# Build artifacts & binaries
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.dll
+*.so
+*.exe
+
+# OS metadata
+.DS_Store
+Thumbs.db

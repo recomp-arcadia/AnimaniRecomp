@@ -1,0 +1,17 @@
+# Clean-Room & Token-Sparsamkeit: Urheberrechtlich geschützte und generierte Dateien ignorieren
+*.iso
+*.xiso
+*.xbe
+*.xmv
+local_work/
+game_files/
+build/
+logs/
+dist/
+**/recomp/gen/
+**/disasm/output/
+recomp_*.c
+recomp_*.h
+*analysis.json
+functions.json
+xrefs.json

@@ -1,0 +1,622 @@
+{
+  "title": "Animaniacs: TGEH",
+  "title_id": "0x494F0003",
+  "xbe_region": {
+    "mask": "0x00000004",
+    "flags": [
+      "REST_OF_WORLD"
+    ]
+  },
+  "xbe_type": "retail",
+  "xdk_version": 5849,
+  "build_date": "2004-11-08 17:06:51 UTC",
+  "entry_point": "0x0010A26A",
+  "image_base": "0x00010000",
+  "image_size": 3629824,
+  "kernel_thunk_addr": "0x001D25E0",
+  "iso_sha256": "ec7b459769f49909b5a1f7c55163d46cc75163acd85a906ced561c384f2ebd13",
+  "default_xbe_sha256": "1f97d17b456373f5968ffda992475b0cf5033481beaae56255ceb63eef5cfa47",
+  "section_count": 12,
+  "sections": [
+    {
+      "name": ".text",
+      "virtual_addr": "0x00011000",
+      "virtual_size": 1279596,
+      "raw_size": 1279596,
+      "flags": "PRE, X, HRO"
+    },
+    {
+      "name": "D3D",
+      "virtual_addr": "0x00149680",
+      "virtual_size": 79116,
+      "raw_size": 64592,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "XGRPH",
+      "virtual_addr": "0x0015CBA0",
+      "virtual_size": 135816,
+      "raw_size": 132620,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "XMV",
+      "virtual_addr": "0x0017DE40",
+      "virtual_size": 163244,
+      "raw_size": 163228,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "D3DX",
+      "virtual_addr": "0x001A5C00",
+      "virtual_size": 35920,
+      "raw_size": 35912,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "DSOUND",
+      "virtual_addr": "0x001AE860",
+      "virtual_size": 121532,
+      "raw_size": 120916,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "XPP",
+      "virtual_addr": "0x001CC320",
+      "virtual_size": 25268,
+      "raw_size": 25268,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": ".rdata",
+      "virtual_addr": "0x001D25E0",
+      "virtual_size": 69564,
+      "raw_size": 69548,
+      "flags": "PRE, X"
+    },
+    {
+      "name": ".data",
+      "virtual_addr": "0x001E35A0",
+      "virtual_size": 1674872,
+      "raw_size": 1079488,
+      "flags": "W, PRE, X"
+    },
+    {
+      "name": "DOLBY",
+      "virtual_addr": "0x0037C420",
+      "virtual_size": 29056,
+      "raw_size": 29036,
+      "flags": "PRE, X, TRO"
+    },
+    {
+      "name": "$$XTIMAGE",
+      "virtual_addr": "0x003835A0",
+      "virtual_size": 10240,
+      "raw_size": 10240,
+      "flags": "INS, HRO, TRO"
+    },
+    {
+      "name": ".XTLID",
+      "virtual_addr": "0x00385DA0",
+      "virtual_size": 1368,
+      "raw_size": 1368,
+      "flags": "INS, HRO, TRO"
+    }
+  ],
+  "libraries": [
+    {
+      "name": "XAPILIB",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "D3D8",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "XGRAPHC",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "XBOXKRNL",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "LIBCMT",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "XMV",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "D3DX8",
+      "version": "1.0.5849"
+    },
+    {
+      "name": "DSOUND",
+      "version": "1.0.5849"
+    }
+  ],
+  "kernel_import_count": 106,
+  "kernel_imports": [
+    {
+      "ordinal": 1,
+      "name": "AvGetSavedDataAddress"
+    },
+    {
+      "ordinal": 2,
+      "name": "AvSendTVEncoderOption"
+    },
+    {
+      "ordinal": 3,
+      "name": "AvSetDisplayMode"
+    },
+    {
+      "ordinal": 4,
+      "name": "AvSetSavedDataAddress"
+    },
+    {
+      "ordinal": 8,
+      "name": "DbgPrint"
+    },
+    {
+      "ordinal": 15,
+      "name": "ExAllocatePoolWithTag"
+    },
+    {
+      "ordinal": 16,
+      "name": "ExEventObjectType"
+    },
+    {
+      "ordinal": 17,
+      "name": "ExFreePool"
+    },
+    {
+      "ordinal": 23,
+      "name": "ExQueryPoolBlockSize"
+    },
+    {
+      "ordinal": 24,
+      "name": "ExQueryNonVolatileSetting"
+    },
+    {
+      "ordinal": 40,
+      "name": "HalDiskCachePartitionCount"
+    },
+    {
+      "ordinal": 44,
+      "name": "HalGetInterruptVector"
+    },
+    {
+      "ordinal": 46,
+      "name": "HalReadWritePCISpace"
+    },
+    {
+      "ordinal": 47,
+      "name": "HalRegisterShutdownNotification"
+    },
+    {
+      "ordinal": 49,
+      "name": "HalReturnToFirmware"
+    },
+    {
+      "ordinal": 67,
+      "name": "IoCreateSymbolicLink"
+    },
+    {
+      "ordinal": 69,
+      "name": "IoDeleteSymbolicLink"
+    },
+    {
+      "ordinal": 95,
+      "name": "KeBugCheck"
+    },
+    {
+      "ordinal": 97,
+      "name": "KeCancelTimer"
+    },
+    {
+      "ordinal": 98,
+      "name": "KeConnectInterrupt"
+    },
+    {
+      "ordinal": 99,
+      "name": "KeDelayExecutionThread"
+    },
+    {
+      "ordinal": 100,
+      "name": "KeDisconnectInterrupt"
+    },
+    {
+      "ordinal": 107,
+      "name": "KeInitializeDpc"
+    },
+    {
+      "ordinal": 109,
+      "name": "KeInitializeInterrupt"
+    },
+    {
+      "ordinal": 113,
+      "name": "KeInitializeTimerEx"
+    },
+    {
+      "ordinal": 119,
+      "name": "KeInsertQueueDpc"
+    },
+    {
+      "ordinal": 128,
+      "name": "KeQuerySystemTime"
+    },
+    {
+      "ordinal": 129,
+      "name": "KeRaiseIrqlToDpcLevel"
+    },
+    {
+      "ordinal": 137,
+      "name": "KeRemoveQueueDpc"
+    },
+    {
+      "ordinal": 139,
+      "name": "KeRestoreFloatingPointState"
+    },
+    {
+      "ordinal": 142,
+      "name": "KeSaveFloatingPointState"
+    },
+    {
+      "ordinal": 143,
+      "name": "KeSetBasePriorityThread"
+    },
+    {
+      "ordinal": 145,
+      "name": "KeSetEvent"
+    },
+    {
+      "ordinal": 149,
+      "name": "KeSetTimer"
+    },
+    {
+      "ordinal": 151,
+      "name": "KeStallExecutionProcessor"
+    },
+    {
+      "ordinal": 153,
+      "name": "KeSynchronizeExecution"
+    },
+    {
+      "ordinal": 159,
+      "name": "KeWaitForSingleObject"
+    },
+    {
+      "ordinal": 160,
+      "name": "KfRaiseIrql"
+    },
+    {
+      "ordinal": 161,
+      "name": "KfLowerIrql"
+    },
+    {
+      "ordinal": 164,
+      "name": "LaunchDataPage"
+    },
+    {
+      "ordinal": 165,
+      "name": "MmAllocateContiguousMemory"
+    },
+    {
+      "ordinal": 166,
+      "name": "MmAllocateContiguousMemoryEx"
+    },
+    {
+      "ordinal": 168,
+      "name": "MmClaimGpuInstanceMemory"
+    },
+    {
+      "ordinal": 171,
+      "name": "MmFreeContiguousMemory"
+    },
+    {
+      "ordinal": 173,
+      "name": "MmGetPhysicalAddress"
+    },
+    {
+      "ordinal": 175,
+      "name": "MmLockUnlockBufferPages"
+    },
+    {
+      "ordinal": 176,
+      "name": "MmLockUnlockPhysicalPage"
+    },
+    {
+      "ordinal": 178,
+      "name": "MmPersistContiguousMemory"
+    },
+    {
+      "ordinal": 179,
+      "name": "MmQueryAddressProtect"
+    },
+    {
+      "ordinal": 180,
+      "name": "MmQueryAllocationSize"
+    },
+    {
+      "ordinal": 181,
+      "name": "MmQueryStatistics"
+    },
+    {
+      "ordinal": 182,
+      "name": "MmSetAddressProtect"
+    },
+    {
+      "ordinal": 184,
+      "name": "NtAllocateVirtualMemory"
+    },
+    {
+      "ordinal": 186,
+      "name": "NtClearEvent"
+    },
+    {
+      "ordinal": 187,
+      "name": "NtClose"
+    },
+    {
+      "ordinal": 189,
+      "name": "NtCreateEvent"
+    },
+    {
+      "ordinal": 190,
+      "name": "NtCreateFile"
+    },
+    {
+      "ordinal": 196,
+      "name": "NtDeviceIoControlFile"
+    },
+    {
+      "ordinal": 198,
+      "name": "NtFlushBuffersFile"
+    },
+    {
+      "ordinal": 199,
+      "name": "NtFreeVirtualMemory"
+    },
+    {
+      "ordinal": 200,
+      "name": "NtFsControlFile"
+    },
+    {
+      "ordinal": 202,
+      "name": "NtOpenFile"
+    },
+    {
+      "ordinal": 203,
+      "name": "NtOpenSymbolicLinkObject"
+    },
+    {
+      "ordinal": 207,
+      "name": "NtQueryDirectoryFile"
+    },
+    {
+      "ordinal": 210,
+      "name": "NtQueryFullAttributesFile"
+    },
+    {
+      "ordinal": 211,
+      "name": "NtQueryInformationFile"
+    },
+    {
+      "ordinal": 215,
+      "name": "NtQuerySymbolicLinkObject"
+    },
+    {
+      "ordinal": 217,
+      "name": "NtQueryVirtualMemory"
+    },
+    {
+      "ordinal": 218,
+      "name": "NtQueryVolumeInformationFile"
+    },
+    {
+      "ordinal": 219,
+      "name": "NtReadFile"
+    },
+    {
+      "ordinal": 225,
+      "name": "NtSetEvent"
+    },
+    {
+      "ordinal": 226,
+      "name": "NtSetInformationFile"
+    },
+    {
+      "ordinal": 233,
+      "name": "NtWaitForSingleObject"
+    },
+    {
+      "ordinal": 234,
+      "name": "NtWaitForSingleObjectEx"
+    },
+    {
+      "ordinal": 236,
+      "name": "NtWriteFile"
+    },
+    {
+      "ordinal": 246,
+      "name": "ObReferenceObjectByHandle"
+    },
+    {
+      "ordinal": 250,
+      "name": "ObfDereferenceObject"
+    },
+    {
+      "ordinal": 255,
+      "name": "PsCreateSystemThreadEx"
+    },
+    {
+      "ordinal": 258,
+      "name": "PsTerminateSystemThread"
+    },
+    {
+      "ordinal": 259,
+      "name": "PsThreadObjectType"
+    },
+    {
+      "ordinal": 260,
+      "name": "RtlAnsiStringToUnicodeString"
+    },
+    {
+      "ordinal": 269,
+      "name": "RtlCompareMemoryUlong"
+    },
+    {
+      "ordinal": 277,
+      "name": "RtlEnterCriticalSection"
+    },
+    {
+      "ordinal": 279,
+      "name": "RtlEqualString"
+    },
+    {
+      "ordinal": 289,
+      "name": "RtlInitAnsiString"
+    },
+    {
+      "ordinal": 291,
+      "name": "RtlInitializeCriticalSection"
+    },
+    {
+      "ordinal": 294,
+      "name": "RtlLeaveCriticalSection"
+    },
+    {
+      "ordinal": 301,
+      "name": "RtlNtStatusToDosError"
+    },
+    {
+      "ordinal": 302,
+      "name": "RtlRaiseException"
+    },
+    {
+      "ordinal": 305,
+      "name": "RtlTimeToTimeFields"
+    },
+    {
+      "ordinal": 312,
+      "name": "RtlUnwind"
+    },
+    {
+      "ordinal": 322,
+      "name": "XboxHardwareInfo"
+    },
+    {
+      "ordinal": 323,
+      "name": "XboxHDKey"
+    },
+    {
+      "ordinal": 324,
+      "name": "XboxKrnlVersion"
+    },
+    {
+      "ordinal": 325,
+      "name": "XboxSignatureKey"
+    },
+    {
+      "ordinal": 326,
+      "name": "XeImageFileName"
+    },
+    {
+      "ordinal": 327,
+      "name": "XeLoadSection"
+    },
+    {
+      "ordinal": 328,
+      "name": "XeUnloadSection"
+    },
+    {
+      "ordinal": 335,
+      "name": "XcSHAInit"
+    },
+    {
+      "ordinal": 336,
+      "name": "XcSHAUpdate"
+    },
+    {
+      "ordinal": 337,
+      "name": "XcSHAFinal"
+    },
+    {
+      "ordinal": 340,
+      "name": "XcHMAC"
+    },
+    {
+      "ordinal": 354,
+      "name": "XboxAlternateSignatureKeys"
+    },
+    {
+      "ordinal": 356,
+      "name": "HalBootSMCVideoMode"
+    },
+    {
+      "ordinal": 357,
+      "name": "IdexChannelObject"
+    },
+    {
+      "ordinal": 360,
+      "name": "HalInitiateShutdown"
+    }
+  ],
+  "unknown_kernel_ordinals": [],
+  "function_stats": {
+    "total": 7345,
+    "grouped": {
+      "crt": 10,
+      "xdk": 0,
+      "rw_middleware": 0,
+      "game": 3413,
+      "stub": 0,
+      "data_init": 0,
+      "unknown": 3922
+    },
+    "raw_categories": {
+      "unknown": 3922,
+      "game_audio": 174,
+      "game_vtable": 2880,
+      "game_vehicle": 38,
+      "game_physics": 26,
+      "game_render": 226,
+      "game_debug": 4,
+      "game_ui": 21,
+      "game_io": 15,
+      "game_camera": 10,
+      "game_network": 6,
+      "crt": 10,
+      "game_video": 5,
+      "game_input": 8
+    }
+  },
+  "detected_formats": {
+    "file_extensions": [
+      ".bin",
+      ".hog",
+      ".txt",
+      ".xbe",
+      ".xmv"
+    ],
+    "xbe_libraries": [
+      "XAPILIB",
+      "D3D8",
+      "XGRAPHC",
+      "XBOXKRNL",
+      "LIBCMT",
+      "XMV",
+      "D3DX8",
+      "DSOUND"
+    ],
+    "string_hints": [
+      "xmv",
+      "fmod",
+      ".wav",
+      ".hog",
+      "tka"
+    ]
+  }
+}
